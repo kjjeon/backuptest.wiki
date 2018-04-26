@@ -287,6 +287,3 @@ And insert usb to target board.
 ```
 nugget#cuapp
 ```
-
-# Wiki
- * [Wiki](http://gitlab.aview.co.kr/avrnd/elephant/wikis/home)
